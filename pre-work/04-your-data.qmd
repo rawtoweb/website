@@ -1,6 +1,8 @@
 ---
 title: "After the workshop: your own dataset"
 editor: source
+aliases:
+  - 03-your-data.html
 ---
 
 ## {{< fa database >}} Publish a dataset of your own

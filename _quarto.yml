@@ -49,15 +49,17 @@ website:
         text: "Start"
       - section: "Pre-work"
         contents:
-          - href: pre-work/01-survey.qmd
-            text: "Step 1: Survey"
-          - href: pre-work/02-check-in.qmd
-            text: "Step 2: First contribution"
+          - href: pre-work/01-github-account.qmd
+            text: "Step 1: GitHub account"
+          - href: pre-work/02-survey.qmd
+            text: "Step 2: Survey"
+          - href: pre-work/03-check-in.qmd
+            text: "Step 3: First contribution"
       - section: "Afterwards"
         contents:
-          - href: pre-work/03-your-data.qmd
+          - href: pre-work/04-your-data.qmd
             text: "Your own dataset"
-          - href: pre-work/04-run-it-yourself.qmd
+          - href: pre-work/05-run-it-yourself.qmd
             text: "Run it yourself"
 
 # Default cohort values. A cohort profile overrides them. The root render
