@@ -1,6 +1,8 @@
 ---
 title: "After the workshop: run it yourself"
 editor: source
+aliases:
+  - 04-run-it-yourself.html
 ---
 
 ## {{< fa laptop-code >}} Build a data package on your own laptop

@@ -31,34 +31,47 @@ website:
     right: "Built with [Quarto](https://quarto.org/). [Source](https://github.com/rawtoweb/website)."
     background: "#F5F5F5"
 
-  sidebar:
-    background: "#F5F5F5"
-    logo: "images/ghe-square-logo.png"
-    pinned: true
-    align: center
-    tools:
-      - icon: github
-        href: https://github.com/rawtoweb
-        text: "rawtoweb on GitHub"
-    style: "docked"
+  # Navigation at the top and a sidebar for the steps, after gitklar/website
+  navbar:
     search: false
-    collapse-level: 1
-    contents:
-      - text: "---"
+    logo: "images/ghe-square-logo.png"
+    logo-alt: "Global Health Engineering, ETH Zurich"
+    background: "#0F4C81"
+    foreground: "#FFFFFF"
+    left:
       - href: index.qmd
         text: "Start"
-      - section: "Pre-work"
-        contents:
-          - href: pre-work/01-survey.qmd
-            text: "Step 1: Survey"
-          - href: pre-work/02-check-in.qmd
-            text: "Step 2: First contribution"
-      - section: "Afterwards"
-        contents:
-          - href: pre-work/03-your-data.qmd
-            text: "Your own dataset"
-          - href: pre-work/04-run-it-yourself.qmd
-            text: "Run it yourself"
+      - href: pre-work/01-github-account.qmd
+        text: "Pre-work"
+      - href: pre-work/04-your-data.qmd
+        text: "After the workshop"
+    right:
+      - icon: github
+        href: https://github.com/rawtoweb
+        aria-label: "rawtoweb on GitHub"
+
+  sidebar:
+    - id: pre-work
+      logo: false
+      title: "Pre-work"
+      background: "#F5F5F5"
+      style: "docked"
+      collapse-level: 2
+      contents:
+        - section: "Pre-work"
+          contents:
+            - href: pre-work/01-github-account.qmd
+              text: "Step 1: GitHub account"
+            - href: pre-work/02-survey.qmd
+              text: "Step 2: Survey"
+            - href: pre-work/03-check-in.qmd
+              text: "Step 3: First contribution"
+        - section: "After the workshop"
+          contents:
+            - href: pre-work/04-your-data.qmd
+              text: "Your own dataset"
+            - href: pre-work/05-run-it-yourself.qmd
+              text: "Run it yourself"
 
 # Default cohort values. A cohort profile overrides them. The root render
 # shows the shared pages with these placeholders.

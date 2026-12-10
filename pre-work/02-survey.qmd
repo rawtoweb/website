@@ -1,0 +1,57 @@
+---
+title: "Step 2: Pre-course survey"
+editor: source
+aliases:
+  - 01-survey.html
+---
+
+## {{< fa clipboard-list >}} Why
+
+The survey tells me who is in the room and what data you work with. It records your GitHub username, which step 3 and the workshop need. Its questions on data curation and on the four themes of the workshop prepare the discussion in the room.
+
+::: {.content-visible when-profile="cohort"}
+
+## {{< fa arrow-up-right-from-square >}} Take the survey
+
+[Open the survey]({{< meta cohort.survey_url >}}){.btn .btn-primary}
+
+Please complete it by [{{< meta cohort.due_date >}}]{.highlight-yellow}.
+
+:::
+
+::: {.content-visible unless-profile="cohort"}
+
+## {{< fa arrow-up-right-from-square >}} Take the survey
+
+The link to the survey is on the page of your workshop (see the table on the [start page](../index.qmd)).
+
+:::
+
+## {{< fa list >}} What it asks
+
+The survey has two parts, and every page shows which part it belongs to.
+
+Part 1 is for planning only. Your individual answers from it are never published.
+
+-   your consent to the use of the answers for this workshop (the answers are stored in Zurich, and your email address is deleted after the workshop);
+-   your email address and your GitHub username;
+-   your work with data and your experience with Git;
+-   up to which protection class you would put data into an AI tool;
+-   what you want to take home (optional).
+
+Your role and your faculty or unit come from your conference registration. The organisers pass them on to me, and the survey does not ask for them again.
+
+Part 2 can become part of the public workshop dataset, without your name, email address, username or any answer from part 1. You decide that in its first question.
+
+-   data curation where you work (the types of raw data you encounter, what helps a person use a dataset);
+-   the four themes of the workshop (oversight, disclosure, sensitive data, credit).
+
+These questions ask for your experience and your opinion. There are no right or wrong answers.
+
+## {{< fa brands github >}} Your GitHub username
+
+The survey asks for your GitHub username. If you have no account yet, create one first in [Step 1: GitHub account](01-github-account.qmd).
+
+## {{< fa arrow-right >}} Next
+
+Stay signed in to GitHub and go on to [Step 3: your first contribution](03-check-in.qmd).

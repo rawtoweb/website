@@ -20,12 +20,12 @@ editor: source
 Thank you for choosing the workshop "From raw data to a website for humans: a live curation workflow with every AI step disclosed".
 
 ::: callout-note
-This page is still subject to change. The agenda can change before the workshop. The two steps of the pre-work stay as they are. The page was last revised on 18 November 2026.
+This page is still subject to change. The agenda can change before the workshop. The page was last revised on 10 December 2026.
 :::
 
 ## {{< fa circle-info >}} What happens in the workshop
 
-In this workshop we build one dataset together. Every participant contributes to it through GitHub, a little before the conference (step 2 below) and the rest in the room, and the contributions arrive as different kinds of raw data.
+In this workshop we build one dataset together. Every participant contributes to it through GitHub, a little before the conference (step 3 below) and the rest in the room, and the contributions arrive as different kinds of raw data.
 
 I then run the workflow live with the free, open source tool [washr]({{< var tools.washr >}}), from these raw files to a data package and its website. A coding agent performs the steps. The points where a person confirms stay visible, and so does the record of what the AI did and of who contributed what. You review the documentation and propose changes on GitHub. In groups we then discuss four themes the workflow raises for data curation.
 
@@ -48,19 +48,20 @@ The workshop runs stages 1 to 4 and 6 live. Stage 5 is explained, and no DOI is 
 
 -   a laptop with its charger, connected to the wifi
 -   a web browser (Chrome, Firefox, Safari or Edge)
--   steps 1 and 2 below completed
+-   steps 1 to 3 below completed
 
 ## {{< fa list-check >}} What to prepare
 
-[Two steps, both by {{< meta cohort.due_date >}}]{.highlight-yellow}.
+[Three steps, all by {{< meta cohort.due_date >}}]{.highlight-yellow}.
 
--   [Step 1](pre-work/01-survey.qmd): Take the pre-course survey. It records your GitHub username and, if you have no account yet, walks you through creating one.
--   [Step 2](pre-work/02-check-in.qmd): Make your first contribution to the workshop dataset, one comment on an issue on GitHub. It tests your account and shows you where to type, before the day and on it.
+-   [Step 1](pre-work/01-github-account.qmd): Create a GitHub account. If you already have one, go straight to step 2.
+-   [Step 2](pre-work/02-survey.qmd): Take the pre-course survey. It records your GitHub username.
+-   [Step 3](pre-work/03-check-in.qmd): Make your first contribution to the workshop dataset, one comment on an issue on GitHub. It tests your account and shows you where to type, before the day and on it.
 
 ### After the workshop
 
--   [Your own dataset](pre-work/03-your-data.qmd): if you could imagine publishing a dataset of your own this way, tell me after the workshop and I follow up with you.
--   [Run it yourself](pre-work/04-run-it-yourself.qmd): how to install R and washr and build a data package on your own laptop. Nobody needs it for the session.
+-   [Your own dataset](pre-work/04-your-data.qmd): if you could imagine publishing a dataset of your own this way, tell me after the workshop and I follow up with you.
+-   [Run it yourself](pre-work/05-run-it-yourself.qmd): how to install R and washr and build a data package on your own laptop. Nobody needs it for the session.
 
 ## {{< fa calendar >}} Agenda (75 minutes)
 
@@ -106,7 +107,7 @@ rawtoweb is a workshop of [{{< var department >}}]({{< var author-url >}}), {{< 
 
 ## {{< fa route >}} How a workshop runs
 
-1.  **Before the day.** Participants take a survey and make a first contribution to the workshop dataset on GitHub, which tests the account they need.
+1.  **Before the day.** Participants create a GitHub account if they have none, take a survey and make a first contribution to the workshop dataset on GitHub, which tests the account they need.
 2.  **On the day.** An introduction to the workflow, the dataset built together and turned into a data package and its website in a live run with washr, a discussion on four themes in groups, and the take home.
 3.  **Afterwards.** Participants who want to publish a dataset of their own this way get a follow-up. The repositories stay public. The pages of a workshop are frozen when it is over, so what a group saw stays as it was.
 
