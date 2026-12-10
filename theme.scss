@@ -22,13 +22,7 @@ $code-color: $ghe-orange;
 
 /*-- scss:rules --*/
 
-// sidebar: logo sized and centered, title text hidden (the logo carries it)
-.sidebar-logo {
-  max-height: 6rem;
-  display: block;
-  margin: 0 auto;
-}
-
+// sidebar: no title above the steps (the sections carry it)
 .sidebar-title {
   display: none;
 }
